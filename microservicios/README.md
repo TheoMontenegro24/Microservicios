@@ -1,6 +1,6 @@
 # Miniactividad: Arquitectura de Microservicios con APIs Multilenguaje, SQLite y Docker
 
-**Estudiante:** _(escribe aquí tu nombre)_
+**Estudiante:** Theo Montenegro
 
 Cuatro APIs independientes, cada una en un lenguaje distinto, con su propia base de datos
 SQLite, su propio `Dockerfile` y su propio volumen de Docker, ejecutadas juntas con Docker Compose.
